@@ -2,7 +2,7 @@
 
 A responsive, dark themed survey builder made with HTML, CSS, and vanilla JavaScript ES modules. Firebase Authentication and Firestore handle accounts, surveys, and responses; Supabase Storage holds uploaded answer files; Chart.js renders choice summaries. There is no build step.
 
-**Live demo:** [[https://mkpalld2008-cp.github.io/my-profile/](https://mkpalld2008-cp.github.io/my-profile/](https://formcraft-ashy-nine.vercel.app/))
+**Live demo:** https://formcraft-ashy-nine.vercel.app/
 
 ## Run locally
 
